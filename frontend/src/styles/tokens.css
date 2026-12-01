@@ -1,0 +1,36 @@
+:root {
+  --color-surface: #faf8ff;
+  --color-surface-dim: #d0d9ff;
+  --color-surface-bright: #faf8ff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f3f3ff;
+  --color-surface-container: #ebedff;
+  --color-surface-container-high: #e3e7ff;
+  --color-surface-container-highest: #dbe1ff;
+  --color-on-surface: #061846;
+  --color-on-surface-variant: #42474e;
+  --color-inverse-surface: #1e2e5c;
+  --color-inverse-on-surface: #eff0ff;
+  --color-outline: #73777f;
+  --color-outline-variant: #c3c7cf;
+  --color-surface-tint: #F8FAFD;
+  --color-primary: #3e6185;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #83a6ce;
+  --color-on-primary-container: #133b5e;
+  --color-inverse-primary: #a6caf3;
+  --color-secondary: #7f4e72;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #ffc2eb;
+  --color-on-secondary-container: #7c4c6f;
+  --color-tertiary: #6e5864;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #b69ca9;
+  --color-on-tertiary-container: #47343f;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-navy-dark: #0B1B32;
+  --color-navy-slate: #26415E;
+  --color-speaker-you: #83A6CE;
+  --color-speaker-them: #C48CB3;
+}

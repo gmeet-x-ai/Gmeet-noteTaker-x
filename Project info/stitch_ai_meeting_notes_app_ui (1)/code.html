@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {"darkMode":"class","theme":{"extend":{"colors":{"on-tertiary-fixed-variant":"#55414c","secondary-fixed":"#ffd7f0","on-background":"#061846","on-primary-fixed":"#001d35","on-secondary-container":"#7c4c6f","surface-container-highest":"#dbe1ff","secondary-fixed-dim":"#f1b4dd","on-primary-fixed-variant":"#24496c","navy-dark":"#0B1B32","primary-fixed-dim":"#a6caf3","on-primary-container":"#133b5e","on-surface":"#061846","surface-container-low":"#f3f3ff","tertiary-container":"#b69ca9","on-secondary":"#ffffff","surface-container-high":"#e3e7ff","outline-variant":"#c3c7cf","surface-dim":"#d0d9ff","surface-card":"#FFFFFF","primary-fixed":"#d0e4ff","surface-tint":"#3e6185","surface-bright":"#faf8ff","tertiary-fixed-dim":"#dbbfcd","tertiary":"#6e5864","secondary-container":"#ffc2eb","surface":"#faf8ff","error":"#ba1a1a","speaker-them":"#C48CB3","outline":"#73777f","background":"#faf8ff","on-secondary-fixed":"#330b2c","primary":"#3e6185","on-error":"#ffffff","speaker-you":"#83A6CE","on-surface-variant":"#42474e","secondary":"#7f4e72","error-container":"#ffdad6","primary-container":"#83a6ce","on-primary":"#ffffff","inverse-surface":"#1e2e5c","on-secondary-fixed-variant":"#653759","surface-glass":"rgba(255, 255, 255, 0.82)","on-error-container":"#93000a","on-tertiary-fixed":"#271720","surface-container-lowest":"#ffffff","on-tertiary":"#ffffff","tertiary-fixed":"#f8dbe9","inverse-on-surface":"#eff0ff","surface-container":"#ebedff","on-tertiary-container":"#47343f","inverse-primary":"#a6caf3","navy-slate":"#26415E","surface-variant":"#dbe1ff"},"borderRadius":{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"},"spacing":{"space-md":"1rem","margin-mobile":"1rem","space-xl":"2.5rem","margin":"2rem","space-xs":"0.25rem","space-sm":"0.5rem","space-lg":"1.5rem","gutter-mobile":"1rem","gutter":"1.5rem"},"fontFamily":{"headline-lg":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"display-hero":["Plus Jakarta Sans"],"headline-xl":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"display-hero-mobile":["Plus Jakarta Sans"]},"fontSize":{"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"26px","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"22px","fontWeight":"400"}],"display-hero":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"800"}],"headline-xl":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["18px",{"lineHeight":"26px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-md":["13px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"700"}],"display-hero-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"800"}]}}}};</script></head><body class="bg-background font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low z-50 flex flex-col shadow-[0_1px_8px_rgba(13,30,76,0.04)]"><div class="h-16 px-6 flex items-center gap-3 bg-surface-container-low"><img alt="Meeting Notetaker Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1U5D-BrUPJi-1qZx5Buvulq_JJA_4LlB0u2WbXD1a81fICNrMqVomlZASqH46sioC1WfuQBQkju0YNyUjCfmGL5A21QTtQVTVjziNYYa5vVcd5Iq0sfwlxSzyrbHagFz2Qwdg_PnZ44xekzuR-vnS9nPyTZNhoIMkavsJq5ZJgsQ8Fhhgt0O7oYBgy6wso8elLNNfSvWVWZ_rqOXAxKnFGMCFEQWr4dCoYb-ad-AhFP"/><span class="font-headline-md text-headline-md text-navy-dark tracking-tight">Notetaker</span></div><div class="px-4 py-2"><div class="flex items-center gap-2 px-3 py-2 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm"><span class="w-2 h-2 rounded-full bg-error animate-pulse"></span> Botless Capture Active</div></div><nav class="flex-1 px-4 py-4 space-y-1.5 overflow-y-auto" data-active-classes="bg-primary-container text-on-primary font-bold shadow-[0_4px_12px_-2px_rgba(131,166,206,0.35)]"><a class="flex items-center gap-3 px-4 py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="live-session" href="#"><span class="material-symbols-outlined text-[20px]">mic</span><span>Live Meeting</span></a><a aria-current="page" class="flex items-center gap-3 px-4 py-2.5 rounded-full transition-all bg-primary-container text-on-primary font-bold shadow-[0_4px_12px_-2px_rgba(131,166,206,0.35)]" data-path="meeting-history" href="#"><span class="material-symbols-outlined text-[20px]">history_edu</span><span>All Meetings</span></a><a class="flex items-center gap-3 px-4 py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="action-items" href="#"><span class="material-symbols-outlined text-[20px]">task_alt</span><span>Action Items</span></a><a class="flex items-center gap-3 px-4 py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="calendar-schedule" href="#"><span class="material-symbols-outlined text-[20px]">calendar_today</span><span>Calendar</span></a><a class="flex items-center gap-3 px-4 py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="insights-analytics" href="#"><span class="material-symbols-outlined text-[20px]">query_stats</span><span>Analytics</span></a><a class="flex items-center gap-3 px-4 py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="team-workspace" href="#"><span class="material-symbols-outlined text-[20px]">group</span><span>Workspace</span></a></nav><div class="p-4 bg-surface-container-low"><a class="flex items-center gap-3 px-4 py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span>Settings</span></a></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-glass backdrop-blur-xl z-40 px-8 flex items-center justify-between shadow-[0_1px_8px_rgba(13,30,76,0.04)]"><div class="flex items-center gap-3"><img alt="Meeting Notetaker Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1U5D-BrUPJi-1qZx5Buvulq_JJA_4LlB0u2WbXD1a81fICNrMqVomlZASqH46sioC1WfuQBQkju0YNyUjCfmGL5A21QTtQVTVjziNYYa5vVcd5Iq0sfwlxSzyrbHagFz2Qwdg_PnZ44xekzuR-vnS9nPyTZNhoIMkavsJq5ZJgsQ8Fhhgt0O7oYBgy6wso8elLNNfSvWVWZ_rqOXAxKnFGMCFEQWr4dCoYb-ad-AhFP"/><div class="relative w-80"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span><input class="w-full bg-surface-container-lowest text-on-surface placeholder:text-outline text-body-sm pl-9 pr-4 py-1.5 rounded-full outline-none focus:ring-2 focus:ring-primary-container transition-all shadow-[0_2px_8px_rgba(13,30,76,0.03)]" placeholder="Search transcripts, notes, tags... (⌘K)" type="text"/></div></div><div class="flex items-center gap-3"><button class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[18px]">notifications</span></button><button class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[18px]">help_outline</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="relative pt-16 w-full px-8 bg-background"><div class="flex flex-col w-full min-w-0 pb-16 space-y-8">
+<!-- Top Ambient Glow Accents -->
+<div class="relative w-full">
+<div class="absolute -top-12 left-1/4 w-96 h-64 bg-secondary-container/20 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<div class="absolute -top-10 right-1/4 w-80 h-72 bg-primary-container/15 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<!-- Quick Action / Top Context Row -->
+<div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-secondary tracking-wider uppercase">Executive Overview</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-emerald-500 inline-block animate-pulse"></span>
+            All systems synced
+          </span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-navy-dark tracking-tight mt-0.5">Welcome back, Sarah</h1>
+</div>
+<!-- Action Pill Group -->
+<div class="flex items-center gap-3">
+<button class="flex items-center gap-2 px-5 py-2.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md shadow-[0_4px_16px_-2px_rgba(131,166,206,0.45)] hover:scale-[1.02] active:scale-[0.98] transition-all">
+<span class="material-symbols-outlined text-[18px]">calendar_add_on</span>
+<span>Connect Calendar</span>
+</button>
+<button class="relative w-10 h-10 rounded-full bg-surface-card flex items-center justify-center text-on-surface-variant hover:text-on-surface shadow-[0_2px_10px_rgba(13,30,76,0.05)] transition-all">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+<span class="absolute top-2 right-2 w-4 h-4 bg-secondary text-on-secondary rounded-full font-label-sm text-[10px] flex items-center justify-center font-bold">3</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-surface-card flex items-center justify-center text-on-surface-variant hover:text-on-surface shadow-[0_2px_10px_rgba(13,30,76,0.05)] transition-all">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Row of 3 Stat Cards -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-6 w-full">
+<!-- Stat Card 1: Meetings this week -->
+<div class="relative overflow-hidden rounded-2xl bg-surface-card p-6 shadow-[0_8px_24px_-4px_rgba(13,30,76,0.05)] hover:shadow-[0_16px_36px_-6px_rgba(13,30,76,0.09)] transition-all duration-300 group">
+<div class="absolute -right-6 -bottom-6 w-32 h-32 bg-secondary-fixed/30 rounded-full blur-2xl pointer-events-none group-hover:scale-125 transition-transform duration-500"></div>
+<div class="flex items-start justify-between">
+<div class="w-12 h-12 rounded-2xl bg-secondary-fixed/50 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[26px]">calendar_month</span>
+</div>
+<button class="text-outline hover:text-on-surface transition-colors p-1 rounded-full hover:bg-surface-container">
+<span class="material-symbols-outlined text-[20px]">more_horiz</span>
+</button>
+</div>
+<div class="mt-4">
+<p class="font-body-md text-body-md text-on-surface-variant font-medium">Meetings this week</p>
+<div class="flex items-baseline gap-3 mt-1">
+<span class="font-display-hero text-[44px] leading-tight text-navy-dark tracking-tight">18</span>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-primary font-bold bg-primary-fixed/40 px-2.5 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+            20% vs last week
+          </span>
+</div>
+</div>
+<!-- Micro activity sparkline visual -->
+<div class="mt-4 pt-3 flex items-end justify-between gap-1.5 h-7">
+<div class="w-full bg-surface-container rounded-full h-2 group-hover:bg-surface-container-high transition-colors"><div class="bg-primary-container h-full rounded-full w-[45%]"></div></div>
+<div class="w-full bg-surface-container rounded-full h-2 group-hover:bg-surface-container-high transition-colors"><div class="bg-primary-container h-full rounded-full w-[70%]"></div></div>
+<div class="w-full bg-surface-container rounded-full h-2 group-hover:bg-surface-container-high transition-colors"><div class="bg-primary-container h-full rounded-full w-[90%]"></div></div>
+<div class="w-full bg-surface-container rounded-full h-2 group-hover:bg-surface-container-high transition-colors"><div class="bg-primary-container h-full rounded-full w-[60%]"></div></div>
+<div class="w-full bg-surface-container rounded-full h-2 group-hover:bg-surface-container-high transition-colors"><div class="bg-secondary-container h-full rounded-full w-[100%]"></div></div>
+</div>
+</div>
+<!-- Stat Card 2: Pending action items -->
+<div class="relative overflow-hidden rounded-2xl bg-surface-card p-6 shadow-[0_8px_24px_-4px_rgba(13,30,76,0.05)] hover:shadow-[0_16px_36px_-6px_rgba(13,30,76,0.09)] transition-all duration-300 group">
+<div class="absolute -right-6 -bottom-6 w-32 h-32 bg-secondary-fixed/30 rounded-full blur-2xl pointer-events-none group-hover:scale-125 transition-transform duration-500"></div>
+<div class="flex items-start justify-between">
+<div class="w-12 h-12 rounded-2xl bg-secondary-fixed/50 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[26px]">assignment_turned_in</span>
+</div>
+<button class="text-outline hover:text-on-surface transition-colors p-1 rounded-full hover:bg-surface-container">
+<span class="material-symbols-outlined text-[20px]">more_horiz</span>
+</button>
+</div>
+<div class="mt-4">
+<p class="font-body-md text-body-md text-on-surface-variant font-medium">Pending action items</p>
+<div class="flex items-baseline gap-3 mt-1">
+<span class="font-display-hero text-[44px] leading-tight text-navy-dark tracking-tight">27</span>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-primary font-bold bg-primary-fixed/40 px-2.5 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+            15% vs last week
+          </span>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-secondary"></span> 11 assigned to you</span>
+<span class="text-outline font-medium">16 team tasks</span>
+</div>
+</div>
+<!-- Stat Card 3: Notes sent -->
+<div class="relative overflow-hidden rounded-2xl bg-surface-card p-6 shadow-[0_8px_24px_-4px_rgba(13,30,76,0.05)] hover:shadow-[0_16px_36px_-6px_rgba(13,30,76,0.09)] transition-all duration-300 group">
+<div class="absolute -right-6 -bottom-6 w-32 h-32 bg-secondary-fixed/30 rounded-full blur-2xl pointer-events-none group-hover:scale-125 transition-transform duration-500"></div>
+<div class="flex items-start justify-between">
+<div class="w-12 h-12 rounded-2xl bg-secondary-fixed/50 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[26px]">mark_email_read</span>
+</div>
+<button class="text-outline hover:text-on-surface transition-colors p-1 rounded-full hover:bg-surface-container">
+<span class="material-symbols-outlined text-[20px]">more_horiz</span>
+</button>
+</div>
+<div class="mt-4">
+<p class="font-body-md text-body-md text-on-surface-variant font-medium">Notes sent</p>
+<div class="flex items-baseline gap-3 mt-1">
+<span class="font-display-hero text-[44px] leading-tight text-navy-dark tracking-tight">56</span>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-primary font-bold bg-primary-fixed/40 px-2.5 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+            28% vs last week
+          </span>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-primary"></span> 98.4% open rate</span>
+<span class="text-outline font-medium">Slack &amp; Email</span>
+</div>
+</div>
+</section>
+<!-- Split Content Layout: Upcoming Meetings & Recent Notes -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 w-full items-start">
+<!-- Left Column (7 cols): Upcoming meetings -->
+<div class="lg:col-span-7 flex flex-col rounded-3xl bg-surface-card p-7 shadow-[0_8px_24px_-4px_rgba(13,30,76,0.05)]">
+<div class="flex items-center justify-between pb-5">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-navy-dark">
+<span class="material-symbols-outlined text-[20px]">event_upcoming</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-navy-dark tracking-tight">Upcoming meetings</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Scheduled calendar captures with zero bots</p>
+</div>
+</div>
+<a class="font-label-md text-label-md text-primary hover:text-navy-slate transition-colors flex items-center gap-1 font-semibold" href="#">
+<span>View all</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+<!-- Meeting Items List -->
+<div class="flex flex-col space-y-3.5 mt-2">
+<!-- Meeting Item 1 -->
+<div class="group flex items-center justify-between p-4 rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all">
+<div class="flex items-center gap-4 min-w-0">
+<!-- Date Badge -->
+<div class="flex flex-col items-center justify-center w-14 h-14 rounded-xl bg-surface-card shadow-sm flex-shrink-0 text-center">
+<span class="font-label-sm text-[10px] uppercase font-bold text-tertiary tracking-wider">MAY</span>
+<span class="font-headline-md text-headline-md text-navy-dark font-extrabold leading-tight">16</span>
+</div>
+<!-- Meeting Info -->
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<h3 class="font-headline-md text-body-lg text-navy-dark font-bold truncate group-hover:text-primary transition-colors">Product Strategy Sync</h3>
+<!-- Google Meet icon mockup via SVG -->
+<svg class="w-4 h-4 flex-shrink-0" viewbox="0 0 24 24">
+<path d="M12 5v14l-5-4V9z" fill="#EA4335"></path>
+<path d="M12 5l5 4v6l-5 4z" fill="#4285F4"></path>
+<path d="M3 8v8l4 3V5z" fill="#FBBC04"></path>
+<path d="M17 9v6l4 3V6z" fill="#34A853"></path>
+</svg>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant font-body-sm text-body-sm mt-0.5 flex-wrap">
+<span class="text-navy-dark font-semibold">Today</span>
+<span class="text-outline-variant">•</span>
+<span>10:00 – 10:45 AM</span>
+<span class="text-outline-variant">•</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">group</span>
+                  6 attendees
+                </span>
+</div>
+</div>
+</div>
+<!-- Recording Badge -->
+<div class="flex-shrink-0 ml-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-secondary-fixed/50 text-secondary font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+              Recording will auto-start
+            </span>
+</div>
+</div>
+<!-- Meeting Item 2 -->
+<div class="group flex items-center justify-between p-4 rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all">
+<div class="flex items-center gap-4 min-w-0">
+<div class="flex flex-col items-center justify-center w-14 h-14 rounded-xl bg-surface-card shadow-sm flex-shrink-0 text-center">
+<span class="font-label-sm text-[10px] uppercase font-bold text-tertiary tracking-wider">MAY</span>
+<span class="font-headline-md text-headline-md text-navy-dark font-extrabold leading-tight">16</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<h3 class="font-headline-md text-body-lg text-navy-dark font-bold truncate group-hover:text-primary transition-colors">Marketing Weekly Standup</h3>
+<svg class="w-4 h-4 flex-shrink-0" viewbox="0 0 24 24">
+<path d="M12 5v14l-5-4V9z" fill="#EA4335"></path>
+<path d="M12 5l5 4v6l-5 4z" fill="#4285F4"></path>
+<path d="M3 8v8l4 3V5z" fill="#FBBC04"></path>
+<path d="M17 9v6l4 3V6z" fill="#34A853"></path>
+</svg>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant font-body-sm text-body-sm mt-0.5 flex-wrap">
+<span class="text-navy-dark font-semibold">Today</span>
+<span class="text-outline-variant">•</span>
+<span>1:00 – 1:30 PM</span>
+<span class="text-outline-variant">•</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">group</span>
+                  8 attendees
+                </span>
+</div>
+</div>
+</div>
+<div class="flex-shrink-0 ml-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-secondary-fixed/50 text-secondary font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+              Recording will auto-start
+            </span>
+</div>
+</div>
+<!-- Meeting Item 3 -->
+<div class="group flex items-center justify-between p-4 rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all">
+<div class="flex items-center gap-4 min-w-0">
+<div class="flex flex-col items-center justify-center w-14 h-14 rounded-xl bg-surface-card shadow-sm flex-shrink-0 text-center">
+<span class="font-label-sm text-[10px] uppercase font-bold text-tertiary tracking-wider">MAY</span>
+<span class="font-headline-md text-headline-md text-navy-dark font-extrabold leading-tight">17</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<h3 class="font-headline-md text-body-lg text-navy-dark font-bold truncate group-hover:text-primary transition-colors">Client Onboarding Call</h3>
+<svg class="w-4 h-4 flex-shrink-0" viewbox="0 0 24 24">
+<path d="M12 5v14l-5-4V9z" fill="#EA4335"></path>
+<path d="M12 5l5 4v6l-5 4z" fill="#4285F4"></path>
+<path d="M3 8v8l4 3V5z" fill="#FBBC04"></path>
+<path d="M17 9v6l4 3V6z" fill="#34A853"></path>
+</svg>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant font-body-sm text-body-sm mt-0.5 flex-wrap">
+<span class="text-tertiary font-semibold">Tomorrow</span>
+<span class="text-outline-variant">•</span>
+<span>11:00 – 11:45 AM</span>
+<span class="text-outline-variant">•</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">group</span>
+                  4 attendees
+                </span>
+</div>
+</div>
+</div>
+<div class="flex-shrink-0 ml-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-secondary-fixed/50 text-secondary font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+              Recording will auto-start
+            </span>
+</div>
+</div>
+<!-- Meeting Item 4 -->
+<div class="group flex items-center justify-between p-4 rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all">
+<div class="flex items-center gap-4 min-w-0">
+<div class="flex flex-col items-center justify-center w-14 h-14 rounded-xl bg-surface-card shadow-sm flex-shrink-0 text-center">
+<span class="font-label-sm text-[10px] uppercase font-bold text-tertiary tracking-wider">MAY</span>
+<span class="font-headline-md text-headline-md text-navy-dark font-extrabold leading-tight">17</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<h3 class="font-headline-md text-body-lg text-navy-dark font-bold truncate group-hover:text-primary transition-colors">Design Review</h3>
+<svg class="w-4 h-4 flex-shrink-0" viewbox="0 0 24 24">
+<path d="M12 5v14l-5-4V9z" fill="#EA4335"></path>
+<path d="M12 5l5 4v6l-5 4z" fill="#4285F4"></path>
+<path d="M3 8v8l4 3V5z" fill="#FBBC04"></path>
+<path d="M17 9v6l4 3V6z" fill="#34A853"></path>
+</svg>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant font-body-sm text-body-sm mt-0.5 flex-wrap">
+<span class="text-tertiary font-semibold">Tomorrow</span>
+<span class="text-outline-variant">•</span>
+<span>3:00 – 4:00 PM</span>
+<span class="text-outline-variant">•</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">group</span>
+                  5 attendees
+                </span>
+</div>
+</div>
+</div>
+<div class="flex-shrink-0 ml-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-secondary-fixed/50 text-secondary font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+              Recording will auto-start
+            </span>
+</div>
+</div>
+</div>
+<!-- Bottom Card Action Link -->
+<div class="pt-6 mt-2 flex items-center justify-center">
+<a class="font-label-md text-label-md text-primary hover:text-navy-dark font-bold flex items-center gap-1.5 group transition-colors" href="#">
+<span>View full calendar</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Right Column (5 cols): Recent notes -->
+<div class="lg:col-span-5 flex flex-col rounded-3xl bg-surface-card p-7 shadow-[0_8px_24px_-4px_rgba(13,30,76,0.05)]">
+<div class="flex items-center justify-between pb-5">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-navy-dark">
+<span class="material-symbols-outlined text-[20px]">auto_stories</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-navy-dark tracking-tight">Recent notes</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">AI-generated summaries &amp; deliverables</p>
+</div>
+</div>
+<a class="font-label-md text-label-md text-primary hover:text-navy-slate transition-colors flex items-center gap-1 font-semibold" href="#">
+<span>View all</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+<!-- Notes Stack -->
+<div class="flex flex-col space-y-4 mt-2">
+<!-- Note 1: Product Strategy Sync -->
+<div class="p-5 rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all flex flex-col space-y-3 group">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed/40 flex items-center justify-center text-secondary flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">description</span>
+</div>
+<div>
+<h3 class="font-headline-md text-body-lg text-navy-dark font-bold group-hover:text-primary transition-colors">Product Strategy Sync</h3>
+<span class="font-body-sm text-[11px] text-tertiary font-medium">Synced 42m ago</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed/50 text-navy-slate font-label-sm text-label-sm font-semibold">Draft</span>
+<button class="text-outline hover:text-on-surface p-1">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 leading-relaxed">
+            Discussed Q3 roadmap priorities and alignment on key initiatives. Decided to focus on user activation, onboarding flow, and reducing time to value across platforms.
+          </p>
+<!-- Owner Avatars & Action Chips -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center -space-x-2">
+<img class="w-7 h-7 rounded-full ring-2 ring-surface-card object-cover" data-alt="Close-up professional portrait of a modern smiling female product manager in natural office lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwQAvZe--S0yvm8wyfsnCAng8qcP8XqSNwELw-Qku-HN0Zj7pYFYM5_gKluAvzEyrSwl_WWs_EhNZ_j8pz-n7RVxvvPUk_6ZOaKaERyqaVTQFdKf4XB2b6STnR797FI6D9YTLMeoxGKpRtlSvW8r_Ri3pJeuSSRcGnHNDEp1Waj5cT2NuFrAp2Wm29uwmQMe847YtXqrwFjqmIFVtJZqVP2B2INXNg43X8TVsYiDw"/>
+<img class="w-7 h-7 rounded-full ring-2 ring-surface-card object-cover" data-alt="Close-up corporate headshot of a confident engineer wearing glasses and navy shirt with daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-9qBAw0BtbhBG5aKvMDWYW7BM-vuYWCc61Z8GIhqD_qcIIakfqgVKevDfvuT2Mi1uTQUb4xFJm9DY4xAayYb6J4A--mwXPD_k3r_H82Rodg-jVs9VgL3R6ixD3FGpcGj-DaDsrsAyLwziXcqv6jCRhaFBl7i71rA1uHExiwpm4jae98aUU1xl-lmCmEHk26t3X2-fODM92qwIpa01ZJNEHk4JCrCCRmXqCgpcV-M"/>
+<img class="w-7 h-7 rounded-full ring-2 ring-surface-card object-cover" data-alt="Professional smiling male designer headshot with casual collar shirt in minimalist bright studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDT2Yr5nE55Qw8JmxtokJ_oXbizGVAc5WryEcuOlVtCceK_TyGuUCK4YR3qIULJENer4FfzhADtNUTFcD5UNIoS4FuZ2qhiVbbw0tDnYIydTGBYwUunP5G0w3QvI8ecNtAHdheNhZ3Wt44YMe1cGoAPEDmCTtT-RCYdT5Krnx9Bhc7Go8eh438FKtkdpwNMu_WJoBFXdX-YERyLzQw5lhVXJKsYjzlXPq3ysKt_Gac"/>
+<span class="w-7 h-7 rounded-full bg-surface-container-high ring-2 ring-surface-card flex items-center justify-center font-label-sm text-[10px] font-bold text-navy-slate">+3</span>
+</div>
+<span class="font-label-sm text-[11px] text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">checklist</span>
+              5 items
+            </span>
+</div>
+</div>
+<!-- Note 2: Marketing Weekly Standup -->
+<div class="p-5 rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all flex flex-col space-y-3 group">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed/40 flex items-center justify-center text-secondary flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">description</span>
+</div>
+<div>
+<h3 class="font-headline-md text-body-lg text-navy-dark font-bold group-hover:text-primary transition-colors">Marketing Weekly Standup</h3>
+<span class="font-body-sm text-[11px] text-tertiary font-medium">Sent yesterday</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-label-sm text-label-sm font-semibold">Sent</span>
+<button class="text-outline hover:text-on-surface p-1">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 leading-relaxed">
+            Reviewed campaign performance, identified bottlenecks, and planned content for next week. Agreed on shifting spend to top of funnel video experiments.
+          </p>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center -space-x-2">
+<img class="w-7 h-7 rounded-full ring-2 ring-surface-card object-cover" data-alt="Headshot of a creative marketing lead woman with soft daylight backdrop and warm friendly smile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkwcCf5aQmee7119oyeR0gpZEoJHt45xVqBoUoJO2ERb0Gin92pswoLQ8283owB0OX4wKJVbGaUPGU8UsIyMnKNA7nwVS7KkurbjcPQe_SjxgauYo_npHN5yFWWX7A_3DZaPTdnzctzFewvkMRJQBtMej0r0sACaHDnfhZuouXe8vQbQX1zeaN5YgzYnMaywVuIkdqozzps4vD8O_NaVCS3C-97IG0ZBennXvmqoM"/>
+<img class="w-7 h-7 rounded-full ring-2 ring-surface-card object-cover" data-alt="Portrait of an executive director in a clean contemporary workspace with bright ambient illumination" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvSLGN8n8I6MuMy_E8Ngaal2t0khTPDbx3NXK5Bfo2z4WGaEfXH6BR427wvYL9iDSxXYLwG8Ghau1zMqr7LQcCUaKZOlcVvo0-CsoDPkxeaUSpO19CFrDguLTptz5oWeraSQLmGZsNeYsii75qRcCUNSpi27mPMYy3A0vyYcaAeLLV1JrPIJfgCl83jJS_i-nAjWNIixJXlew9s6KAqr7SYC5gZBHPsXCK9WbqhXs"/>
+<img class="w-7 h-7 rounded-full ring-2 ring-surface-card object-cover" data-alt="Confident young professional male in soft lighting looking directly at camera with subtle smile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAO7_H74aNH4B6EOp_pDiYnDJCvj3VrHZTCtrucSrHsZv9_d4P27nohepsBaKVxC2uxIdkS2XFgv5QIJ47srmOcFEv0Fev2ZqiVHDYwnKKWlm828_XKv0afa0UOGN7XZJiDDEBRSk3tmQvyWWX6RmDUPomC3EYkByLkvcKLk-74EUaQxSWZRv9EEP1ujrydLFtHQHyddRekZ_N5MTRK3tz0R2tzvdEv6lqfqCLTARI"/>
+<span class="w-7 h-7 rounded-full bg-surface-container-high ring-2 ring-surface-card flex items-center justify-center font-label-sm text-[10px] font-bold text-navy-slate">+5</span>
+</div>
+<span class="font-label-sm text-[11px] text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">send</span>
+              Slack sent
+            </span>
+</div>
+</div>
+<!-- Note 3: Client Onboarding Call -->
+<div class="p-5 rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all flex flex-col space-y-3 group">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed/40 flex items-center justify-center text-secondary flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">description</span>
+</div>
+<div>
+<h3 class="font-headline-md text-body-lg text-navy-dark font-bold group-hover:text-primary transition-colors">Client Onboarding Call</h3>
+<span class="font-body-sm text-[11px] text-tertiary font-medium">May 14 • Complete</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">Follow-up sent</span>
+<button class="text-outline hover:text-on-surface p-1">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 leading-relaxed">
+            Onboarding plan reviewed. Kickoff tasks assigned and timeline confirmed with the client team. Next review set for milestone checkpoint on Tuesday.
+          </p>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center -space-x-2">
+<img class="w-7 h-7 rounded-full ring-2 ring-surface-card object-cover" data-alt="Portrait of an enterprise client partner in business casual setting looking relaxed and engaged" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCroYHlyUuPVJ1kLRX08s_FUNT3EZ9r-bxuaIkVAAwU_ATBZkwZxNT-S5EzBE4WxOB5xGm4zEB9E2DlhwHcVGtG1bgigxt2RnlrWf8XtfOK6n1v1oSkQwxVDuCjQ4_ETw7cHFC4cABHDyFTPL1GujHq6AJkcJ2jA7cFTyDUYyXV9HNc6Qxi1AC32lxCKfouMx6OARmtXo-akyXHoQbxXRRcL_2MLYMPFXOuU3fsQHc"/>
+<img class="w-7 h-7 rounded-full ring-2 ring-surface-card object-cover" data-alt="Warm portrait of tech consultant woman smiling gently with subtle bokeh background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACqonY73EWfdxtHcA5-WvndWc2WwDckjatT3TDPLAoj-fC-r-IO-252H-9GyeZvsOOPpv6c8zViA7qYumIqn7F21ujXHyQJf2Kq-KDruu9NhWnCXI1txA-b1_fx3IUMmVLyXdkWJZNRUvd2793cgRwTE8CU3JaO7mbbLnztJIyO4WDdjm3owbiHvLKnJI9g0hLBSzFBOqTiuVWVeeXL1MiZxsTYPhtQ4YXtU3Jixg"/>
+<img class="w-7 h-7 rounded-full ring-2 ring-surface-card object-cover" data-alt="Studio portrait of a business founder with dark hair and thoughtful confident look" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCESM3E8I5R7DIieRwuYMGWj7oK7_sriBGfAyPwrF6sj5BP7SOMJbgg_Ww1ki1nvGkCrNuxrVl-V5SFgx38g89Bx4-li9lrhIvviR0dS4_6xLqgZTNm5Z16cnNhNv5BOuoPqzQmqKr53eB7TO-HEzATDkwrg6l8USkPUPh0lNuw4T7bU1paezyGLoG3PFyII7knzJOfnXvA0ThNFptoxV7bDqIvPpUY5oSIW2tdtwc"/>
+<span class="w-7 h-7 rounded-full bg-surface-container-high ring-2 ring-surface-card flex items-center justify-center font-label-sm text-[10px] font-bold text-navy-slate">+2</span>
+</div>
+<span class="font-label-sm text-[11px] text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">done_all</span>
+              Delivered
+            </span>
+</div>
+</div>
+</div>
+<!-- Bottom Card Action Link -->
+<div class="pt-6 mt-2 flex items-center justify-center">
+<a class="font-label-md text-label-md text-primary hover:text-navy-dark font-bold flex items-center gap-1.5 group transition-colors" href="#">
+<span>View all notes</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Bottom Workspace Banner / Botless Privacy Guarantee -->
+<div class="w-full rounded-2xl bg-gradient-to-r from-navy-dark via-navy-slate to-navy-dark p-6 text-on-primary flex flex-wrap items-center justify-between gap-6 shadow-[0_12px_28px_rgba(11,27,50,0.18)]">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-primary-fixed">
+<span class="material-symbols-outlined text-[24px]">verified_user</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h4 class="font-headline-md text-body-lg text-on-primary font-bold">100% Botless Audio Pipeline</h4>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container/30 text-secondary-fixed text-label-sm font-semibold tracking-wide">Client-Side</span>
+</div>
+<p class="font-body-sm text-body-sm text-surface-container-highest mt-0.5">
+          Zero intrusive bots in your calls. Audio is captured natively via device system audio stream with end-to-end encryption.
+        </p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 text-on-primary font-label-md text-label-md transition-all">
+        Audit Log
+      </button>
+<button class="px-5 py-2 rounded-full bg-primary-container text-on-primary font-label-md text-label-md font-bold hover:scale-[1.02] active:scale-[0.98] transition-all shadow-[0_4px_12px_rgba(131,166,206,0.3)]">
+        Audio Preferences
+      </button>
+</div>
+</div>
+</div></main></div></body></html>
