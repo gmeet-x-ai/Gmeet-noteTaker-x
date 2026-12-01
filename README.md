@@ -225,10 +225,3 @@ The desktop agent will automatically capture your default microphone and default
 
 ---
 
-## 📄 License
-MIT License. Built with ❤️ for botless productivity.
-#   G m e e t - n o t e T a k e r - x  
- #   G m e e t - n o t e T a k e r - x  
- #   G m e e t - n o t e T a k e r - x  
- #   G m e e t - n o t e T a k e r - x  
- 
